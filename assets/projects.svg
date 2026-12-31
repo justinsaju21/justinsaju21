@@ -1,23 +1,31 @@
-<svg width="960" height="356" viewBox="0 0 960 356" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Selected Projects: Echo AI, AI Virtual Sensor Laboratory, 5x5x5 Wireless LED Matrix, and Portfolio Platform">
+<svg width="960" height="544" viewBox="0 0 960 544" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Selected Projects: Echo AI, Hybrid Quantum ML QLSTM, CVIS, REPCB Vision-to-eBoM, ECHO Digital Infrastructure, and Hybrid Approximate Multiplier">
   <defs>
     <linearGradient id="cardBg" x1="0" y1="0" x2="470" y2="168" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#111319" />
       <stop offset="100%" stop-color="#0B0C10" />
     </linearGradient>
     <radialGradient id="topTint1" cx="0%" cy="0%" r="100%" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 10) scale(260 120)">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14" />
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.15" />
       <stop offset="100%" stop-color="#0B0C10" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="topTint2" cx="0%" cy="0%" r="100%" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 10) scale(260 120)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.15" />
       <stop offset="100%" stop-color="#0B0C10" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="topTint3" cx="0%" cy="0%" r="100%" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 10) scale(260 120)">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.13" />
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15" />
       <stop offset="100%" stop-color="#0B0C10" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="topTint4" cx="0%" cy="0%" r="100%" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 10) scale(260 120)">
-      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.13" />
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#0B0C10" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="topTint5" cx="0%" cy="0%" r="100%" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 10) scale(260 120)">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0B0C10" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="topTint6" cx="0%" cy="0%" r="100%" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 10) scale(260 120)">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.13" />
       <stop offset="100%" stop-color="#0B0C10" stop-opacity="0" />
     </radialGradient>
     <style>
@@ -25,12 +33,14 @@
       .mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; }
       @keyframes softPulse {
         0%, 100% { opacity: 1; }
-        50% { opacity: 0.4; }
+        50% { opacity: 0.35; }
       }
-      .dot1 { animation: softPulse 3.2s ease-in-out infinite; }
-      .dot2 { animation: softPulse 3.2s ease-in-out 0.8s infinite; }
-      .dot3 { animation: softPulse 3.2s ease-in-out 1.6s infinite; }
-      .dot4 { animation: softPulse 3.2s ease-in-out 2.4s infinite; }
+      .d1 { animation: softPulse 3.2s ease-in-out infinite; }
+      .d2 { animation: softPulse 3.2s ease-in-out 0.55s infinite; }
+      .d3 { animation: softPulse 3.2s ease-in-out 1.1s infinite; }
+      .d4 { animation: softPulse 3.2s ease-in-out 1.65s infinite; }
+      .d5 { animation: softPulse 3.2s ease-in-out 2.2s infinite; }
+      .d6 { animation: softPulse 3.2s ease-in-out 2.75s infinite; }
     </style>
   </defs>
 
@@ -39,66 +49,100 @@
     <rect x="0.5" y="0.5" width="469" height="167" rx="14" fill="url(#cardBg)" stroke="#27272A" stroke-width="1" />
     <rect x="0.5" y="0.5" width="469" height="167" rx="14" fill="url(#topTint1)" />
     <rect x="24" y="22" width="102" height="22" rx="11" fill="#818CF8" fill-opacity="0.12" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1" />
-    <circle cx="36" cy="33" r="3" fill="#818CF8" class="dot1" />
+    <circle cx="36" cy="33" r="3" fill="#818CF8" class="d1" />
     <text x="45" y="37" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#A5B4FC">AI SYSTEMS</text>
     <text x="446" y="37" text-anchor="end" class="mono" font-size="11" fill="#52525B">01</text>
 
-    <text x="24" y="74" class="sans" font-size="20" font-weight="650" letter-spacing="-0.4" fill="#FAFAFA">Echo AI</text>
-    <text x="24" y="98" class="sans" font-size="13.5" fill="#A1A1AA">Local multi-model voice assistant engineered for on-device</text>
-    <text x="24" y="116" class="sans" font-size="13.5" fill="#A1A1AA">reasoning and real-time speech with zero cloud APIs.</text>
+    <text x="24" y="74" class="sans" font-size="19.5" font-weight="650" letter-spacing="-0.4" fill="#FAFAFA">Echo AI — Multi-Agent Assistant</text>
+    <text x="24" y="98" class="sans" font-size="13.2" fill="#A1A1AA">Local-first voice assistant with 9 specialized LLM experts,</text>
+    <text x="24" y="116" class="sans" font-size="13.2" fill="#A1A1AA">JIT 8GB VRAM orchestration, 3D avatar &amp; long-term memory.</text>
 
     <line x1="24" y1="132" x2="446" y2="132" stroke="#27272A" stroke-width="1" />
     <text x="24" y="152" class="mono" font-size="11" fill="#71717A">Python  ·  FastAPI  ·  PyTorch  ·  Faster-Whisper</text>
   </g>
 
-  <!-- Card 2: AI Virtual Sensor Lab -->
+  <!-- Card 2: Hybrid Quantum ML (QLSTM) -->
   <g transform="translate(490, 0)">
     <rect x="0.5" y="0.5" width="469" height="167" rx="14" fill="url(#cardBg)" stroke="#27272A" stroke-width="1" />
     <rect x="0.5" y="0.5" width="469" height="167" rx="14" fill="url(#topTint2)" />
-    <rect x="24" y="22" width="134" height="22" rx="11" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1" />
-    <circle cx="36" cy="33" r="3" fill="#38BDF8" class="dot2" />
-    <text x="45" y="37" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#7DD3FC">IOT DIGITAL TWIN</text>
+    <rect x="24" y="22" width="106" height="22" rx="11" fill="#C084FC" fill-opacity="0.12" stroke="#C084FC" stroke-opacity="0.28" stroke-width="1" />
+    <circle cx="36" cy="33" r="3" fill="#C084FC" class="d2" />
+    <text x="45" y="37" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#D8B4FE">QUANTUM ML</text>
     <text x="446" y="37" text-anchor="end" class="mono" font-size="11" fill="#52525B">02</text>
 
-    <text x="24" y="74" class="sans" font-size="20" font-weight="650" letter-spacing="-0.4" fill="#FAFAFA">AI Virtual Sensor Laboratory</text>
-    <text x="24" y="98" class="sans" font-size="13.5" fill="#A1A1AA">Real-time hardware telemetry digital twin streaming into a</text>
-    <text x="24" y="116" class="sans" font-size="13.5" fill="#A1A1AA">modern dashboard augmented by the Google Gemini API.</text>
+    <text x="24" y="74" class="sans" font-size="19.5" font-weight="650" letter-spacing="-0.4" fill="#FAFAFA">Hybrid Quantum ML (QLSTM)</text>
+    <text x="24" y="98" class="sans" font-size="13.2" fill="#A1A1AA">Research framework benchmarking Hybrid Quantum LSTMs</text>
+    <text x="24" y="116" class="sans" font-size="13.2" fill="#A1A1AA">on HDFC, ICICI, and SBI equities across quantum backends.</text>
 
     <line x1="24" y1="132" x2="446" y2="132" stroke="#27272A" stroke-width="1" />
-    <text x="24" y="152" class="mono" font-size="11" fill="#71717A">Arduino  ·  ESP8266  ·  Next.js  ·  Gemini API</text>
+    <text x="24" y="152" class="mono" font-size="11" fill="#71717A">PyTorch  ·  PennyLane  ·  Qiskit  ·  IBM Quantum</text>
   </g>
 
-  <!-- Card 3: 5x5x5 Wireless LED Matrix -->
+  <!-- Card 3: CVIS -->
   <g transform="translate(0, 188)">
     <rect x="0.5" y="0.5" width="469" height="167" rx="14" fill="url(#cardBg)" stroke="#27272A" stroke-width="1" />
     <rect x="0.5" y="0.5" width="469" height="167" rx="14" fill="url(#topTint3)" />
-    <rect x="24" y="22" width="142" height="22" rx="11" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.28" stroke-width="1" />
-    <circle cx="36" cy="33" r="3" fill="#34D399" class="dot3" />
-    <text x="45" y="37" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#6EE7B7">EMBEDDED HARDWARE</text>
+    <rect x="24" y="22" width="156" height="22" rx="11" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1" />
+    <circle cx="36" cy="33" r="3" fill="#38BDF8" class="d3" />
+    <text x="45" y="37" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#7DD3FC">SYSTEM ARCHITECTURE</text>
     <text x="446" y="37" text-anchor="end" class="mono" font-size="11" fill="#52525B">03</text>
 
-    <text x="24" y="74" class="sans" font-size="20" font-weight="650" letter-spacing="-0.4" fill="#FAFAFA">5×5×5 Wireless LED Matrix</text>
-    <text x="24" y="98" class="sans" font-size="13.5" fill="#A1A1AA">Custom 3D holographic display driven wirelessly via ESP32</text>
-    <text x="24" y="116" class="sans" font-size="13.5" fill="#A1A1AA">using Wi-Fi networking and custom C++ multiplexing.</text>
+    <text x="24" y="74" class="sans" font-size="19.5" font-weight="650" letter-spacing="-0.4" fill="#FAFAFA">CVIS: Connected Vehicle System</text>
+    <text x="24" y="98" class="sans" font-size="13.2" fill="#A1A1AA">Secure cloud-centric automotive AI architecture where an</text>
+    <text x="24" y="116" class="sans" font-size="13.2" fill="#A1A1AA">ESP8266-class vehicle operates as a thin networked client.</text>
 
     <line x1="24" y1="132" x2="446" y2="132" stroke="#27272A" stroke-width="1" />
-    <text x="24" y="152" class="mono" font-size="11" fill="#71717A">ESP32  ·  C++  ·  Wi-Fi  ·  Multiplexing</text>
+    <text x="24" y="152" class="mono" font-size="11" fill="#71717A">TypeScript  ·  ESP8266  ·  Cloud AI  ·  IoT</text>
   </g>
 
-  <!-- Card 4: Portfolio Platform -->
+  <!-- Card 4: REPCB -->
   <g transform="translate(490, 188)">
     <rect x="0.5" y="0.5" width="469" height="167" rx="14" fill="url(#cardBg)" stroke="#27272A" stroke-width="1" />
     <rect x="0.5" y="0.5" width="469" height="167" rx="14" fill="url(#topTint4)" />
-    <rect x="24" y="22" width="118" height="22" rx="11" fill="#C084FC" fill-opacity="0.12" stroke="#C084FC" stroke-opacity="0.28" stroke-width="1" />
-    <circle cx="36" cy="33" r="3" fill="#C084FC" class="dot4" />
-    <text x="45" y="37" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#D8B4FE">WEB PLATFORM</text>
+    <rect x="24" y="22" width="132" height="22" rx="11" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.28" stroke-width="1" />
+    <circle cx="36" cy="33" r="3" fill="#F59E0B" class="d4" />
+    <text x="45" y="37" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#FCD34D">COMPUTER VISION</text>
     <text x="446" y="37" text-anchor="end" class="mono" font-size="11" fill="#52525B">04</text>
 
-    <text x="24" y="74" class="sans" font-size="20" font-weight="650" letter-spacing="-0.4" fill="#FAFAFA">Modern Portfolio Platform</text>
-    <text x="24" y="98" class="sans" font-size="13.5" fill="#A1A1AA">Content-managed full-stack web platform built as a fast,</text>
-    <text x="24" y="116" class="sans" font-size="13.5" fill="#A1A1AA">centralized documentation and portfolio hub.</text>
+    <text x="24" y="74" class="sans" font-size="19.5" font-weight="650" letter-spacing="-0.4" fill="#FAFAFA">REPCB: Vision-to-eBoM Pipeline</text>
+    <text x="24" y="98" class="sans" font-size="13.2" fill="#A1A1AA">End-to-end PCBA computer vision, optical marking extraction,</text>
+    <text x="24" y="116" class="sans" font-size="13.2" fill="#A1A1AA">and zero-hallucination Bill of Materials verification reports.</text>
 
     <line x1="24" y1="132" x2="446" y2="132" stroke="#27272A" stroke-width="1" />
-    <text x="24" y="152" class="mono" font-size="11" fill="#71717A">React  ·  Node.js  ·  Sanity CMS</text>
+    <text x="24" y="152" class="mono" font-size="11" fill="#71717A">Computer Vision  ·  Optical Marking  ·  eBoM</text>
+  </g>
+
+  <!-- Card 5: ECHO Digital Infrastructure -->
+  <g transform="translate(0, 376)">
+    <rect x="0.5" y="0.5" width="469" height="167" rx="14" fill="url(#cardBg)" stroke="#27272A" stroke-width="1" />
+    <rect x="0.5" y="0.5" width="469" height="167" rx="14" fill="url(#topTint5)" />
+    <rect x="24" y="22" width="102" height="22" rx="11" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.28" stroke-width="1" />
+    <circle cx="36" cy="33" r="3" fill="#34D399" class="d5" />
+    <text x="45" y="37" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#6EE7B7">PLATFORM</text>
+    <text x="446" y="37" text-anchor="end" class="mono" font-size="11" fill="#52525B">05</text>
+
+    <text x="24" y="74" class="sans" font-size="19.5" font-weight="650" letter-spacing="-0.4" fill="#FAFAFA">ECHO Digital Infrastructure</text>
+    <text x="24" y="98" class="sans" font-size="13.2" fill="#A1A1AA">Department-wide digital hosting platform and operations</text>
+    <text x="24" y="116" class="sans" font-size="13.2" fill="#A1A1AA">backbone for SRMIST ECE Council for Hosting &amp; Operations.</text>
+
+    <line x1="24" y1="132" x2="446" y2="132" stroke="#27272A" stroke-width="1" />
+    <text x="24" y="152" class="mono" font-size="11" fill="#71717A">TypeScript  ·  Next.js  ·  Redis  ·  Vercel</text>
+  </g>
+
+  <!-- Card 6: Hybrid Approximate Multiplier -->
+  <g transform="translate(490, 376)">
+    <rect x="0.5" y="0.5" width="469" height="167" rx="14" fill="url(#cardBg)" stroke="#27272A" stroke-width="1" />
+    <rect x="0.5" y="0.5" width="469" height="167" rx="14" fill="url(#topTint6)" />
+    <rect x="24" y="22" width="118" height="22" rx="11" fill="#F472B6" fill-opacity="0.12" stroke="#F472B6" stroke-opacity="0.28" stroke-width="1" />
+    <circle cx="36" cy="33" r="3" fill="#F472B6" class="d6" />
+    <text x="45" y="37" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#F9A8D4">VLSI &amp; HDL</text>
+    <text x="446" y="37" text-anchor="end" class="mono" font-size="11" fill="#52525B">06</text>
+
+    <text x="24" y="74" class="sans" font-size="19.5" font-weight="650" letter-spacing="-0.4" fill="#FAFAFA">Hybrid Approximate Multiplier</text>
+    <text x="24" y="98" class="sans" font-size="13.2" fill="#A1A1AA">Energy-efficient Verilog HDL arithmetic architecture for</text>
+    <text x="24" y="116" class="sans" font-size="13.2" fill="#A1A1AA">error-resilient DSP workloads and FPGA deployment.</text>
+
+    <line x1="24" y1="132" x2="446" y2="132" stroke="#27272A" stroke-width="1" />
+    <text x="24" y="152" class="mono" font-size="11" fill="#71717A">Verilog HDL  ·  FPGA  ·  DSP  ·  Digital Design</text>
   </g>
 </svg>

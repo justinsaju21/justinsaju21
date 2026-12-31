@@ -5,6 +5,10 @@
 <br />
 
 <div align="center">
+  <a href="https://projects-one-eta.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=FAFAFA" alt="Portfolio" />
+  </a>
+  &nbsp;
   <a href="mailto:justinsaju21@gmail.com">
     <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
@@ -22,11 +26,15 @@
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-### Selected Projects
+### Featured Projects
 
 <div align="center">
-  <img src="./assets/projects.svg" alt="Selected Projects: Echo AI, AI Virtual Sensor Laboratory, 5x5x5 Wireless LED Matrix, Modern Portfolio Platform" width="100%" />
+  <img src="./assets/projects.svg" alt="Featured Projects: Echo AI, Hybrid Quantum ML QLSTM, CVIS, REPCB Vision-to-eBoM, ECHO Digital Infrastructure, and Hybrid Approximate Multiplier" width="100%" />
 </div>
+
+<br />
+
+**Explore more builds &amp; live deployments** — [Echo AI](https://github.com/justinsaju21/echo) · [QLSTM Research](https://github.com/justinsaju21/Q) · [CVIS](https://github.com/justinsaju21/CVIS) · [ECHO Platform](https://echo-zeta-pied.vercel.app) · [IEEE MTT-S SRM](https://ieee-mtts-sbc-srm.vercel.app) · [TABLEAU Virtual Lab](https://tableau-theta.vercel.app) · [LogicMap Pro](https://github.com/justinsaju21/logicmap-pro) · [5×5×5 LED Matrix](https://github.com/justinsaju21/5x5x5_Led_Matrix_Display) · [Hybrid Approximate Multiplier](https://github.com/justinsaju21/Hybrid_Approximate_Multiplier) · [All Projects →](https://projects-one-eta.vercel.app)
 
 <br />
 
@@ -45,7 +53,7 @@
 ### Technical Stack
 
 <div align="center">
-  <img src="./assets/stack.svg" alt="Technical Stack: Languages, AI and Software, Embedded and EDA, Data and Infrastructure" width="100%" />
+  <img src="./assets/stack.svg" alt="Technical Stack: Languages, AI and Quantum ML, Embedded and VLSI, Web, Data and Infra" width="100%" />
 </div>
 
 <br />
