@@ -56,12 +56,12 @@
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=justinsaju21&bg_color=0d1117&title_color=fafafa&text_color=a1a1aa&icon_color=818cf8&border_color=27272a&show_icons=true&border_radius=12&v=2"
+    src="https://github-readme-stats-eight-theta.vercel.app/api?username=justinsaju21&bg_color=0b0c10&title_color=fafafa&text_color=a1a1aa&icon_color=818cf8&border_color=27272a&show_icons=true&border_radius=12"
     alt="Justin Jacob Saju's GitHub statistics"
     width="49%"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=justinsaju21&bg_color=0d1117&title_color=fafafa&text_color=a1a1aa&border_color=27272a&layout=compact&border_radius=12&v=2"
+    src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=justinsaju21&bg_color=0b0c10&title_color=fafafa&text_color=a1a1aa&border_color=27272a&layout=compact&border_radius=12"
     alt="Justin Jacob Saju's most used programming languages"
     width="49%"
   />
