@@ -1,0 +1,140 @@
+<svg width="960" height="270" viewBox="0 0 960 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Justin Jacob Saju - Hardware, Software, and Applied AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#090B14" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="0%" cy="0%" r="100%" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 40) rotate(25) scale(480 260)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="0%" cy="0%" r="100%" gradientUnits="userSpaceOnUse" gradientTransform="translate(820 190) rotate(-20) scale(360 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+
+    <linearGradient id="shimmer" x1="-220" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-220 0" to="1180 0" dur="5.5s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.055" />
+    </pattern>
+
+    <linearGradient id="circuitLine" x1="650" y1="40" x2="910" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.45" />
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.18" />
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="959" height="269" rx="16" />
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.85); }
+      }
+      @keyframes pulseRing {
+        0% { opacity: 0.55; r: 4; }
+        100% { opacity: 0; r: 12; }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); opacity: 0.7; }
+        50% { transform: translateY(-4px); opacity: 1; }
+      }
+      @keyframes nodeGlow {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      .live-dot { transform-origin: 58px 57px; animation: pulseDot 2.4s ease-in-out infinite; }
+      .live-ring { animation: pulseRing 2.4s ease-out infinite; }
+      .drift { animation: floatSlow 6s ease-in-out infinite; }
+      .n1 { animation: nodeGlow 3.2s ease-in-out infinite; }
+      .n2 { animation: nodeGlow 3.2s ease-in-out 0.9s infinite; }
+      .n3 { animation: nodeGlow 3.2s ease-in-out 1.8s infinite; }
+      .n4 { animation: nodeGlow 3.2s ease-in-out 2.5s infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base canvas -->
+    <rect width="960" height="270" fill="url(#bg)" />
+    <rect width="960" height="270" fill="url(#dots)" />
+    <rect width="960" height="270" fill="url(#glowLeft)" />
+    <rect width="960" height="270" fill="url(#glowRight)" />
+
+    <!-- Subtle top shimmer line -->
+    <rect x="0" y="0" width="960" height="2" fill="url(#shimmer)" />
+
+    <!-- Right-side subtle architectural circuit / node motif -->
+    <g class="drift" opacity="0.9">
+      <!-- Outer faint ring -->
+      <circle cx="805" cy="135" r="88" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1" stroke-dasharray="3 6" />
+      <circle cx="805" cy="135" r="56" stroke="#818CF8" stroke-opacity="0.16" stroke-width="1" />
+
+      <!-- Circuit traces -->
+      <path d="M680 135 H749 L776 108 H835 L862 82 H915" stroke="url(#circuitLine)" stroke-width="1.25" fill="none" />
+      <path d="M700 185 H756 L784 157 H838 L868 187 H920" stroke="url(#circuitLine)" stroke-width="1.25" fill="none" />
+      <path d="M726 78 H768 L805 115 V155 L834 184" stroke="url(#circuitLine)" stroke-width="1" fill="none" stroke-opacity="0.7" />
+      <path d="M805 47 V79 M805 191 V223 M717 135 H749 M861 135 H893" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1" />
+
+      <!-- Center chip -->
+      <rect x="783" y="113" width="44" height="44" rx="10" fill="#11131C" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.2" />
+      <rect x="795" y="125" width="20" height="20" rx="5" fill="#818CF8" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1" />
+      <circle cx="805" cy="135" r="3" fill="#38BDF8" class="n2" />
+
+      <!-- Animated nodes -->
+      <circle cx="726" cy="78" r="3.5" fill="#818CF8" class="n1" />
+      <circle cx="862" cy="82" r="3.5" fill="#38BDF8" class="n2" />
+      <circle cx="700" cy="185" r="3" fill="#34D399" class="n3" />
+      <circle cx="868" cy="187" r="3.5" fill="#818CF8" class="n4" />
+      <circle cx="680" cy="135" r="2.5" fill="#FAFAFA" fill-opacity="0.45" class="n3" />
+      <circle cx="915" cy="82" r="2.5" fill="#34D399" class="n1" />
+    </g>
+
+    <!-- Status eyebrow pill -->
+    <rect x="44" y="42" width="268" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
+    <circle cx="58" cy="57" r="4" fill="#34D399" class="live-ring" />
+    <circle cx="58" cy="57" r="3.5" fill="#34D399" class="live-dot" />
+    <text x="72" y="61" class="mono" font-size="11" font-weight="500" letter-spacing="1.2" fill="#D4D4D8">ECE · DATA SCIENCE · SRM IST</text>
+
+    <!-- Main display heading -->
+    <text x="44" y="138" class="sans" font-size="52" font-weight="700" letter-spacing="-1.6" fill="#FAFAFA">Justin Jacob Saju</text>
+
+    <!-- Gradient accent bar -->
+    <rect x="44" y="158" width="84" height="3" rx="1.5" fill="url(#accentGrad)" />
+
+    <!-- Subtitle -->
+    <text x="44" y="191" class="sans" font-size="19" font-weight="400" fill="#A1A1AA">Building systems across <tspan fill="#E4E4E7" font-weight="500">hardware</tspan>, <tspan fill="#E4E4E7" font-weight="500">software</tspan>, and <tspan fill="#E4E4E7" font-weight="500">applied AI</tspan>.</text>
+
+    <!-- Minimal metadata row -->
+    <g transform="translate(44, 218)">
+      <text x="0" y="14" class="mono" font-size="12" fill="#71717A">FOCUS</text>
+      <text x="52" y="14" class="sans" font-size="12.5" fill="#D4D4D8">Local Multi-Model AI  ·  IoT Digital Twins  ·  Embedded Systems</text>
+    </g>
+
+    <!-- Bottom hairline shimmer -->
+    <rect x="0" y="268" width="960" height="2" fill="url(#shimmer)" opacity="0.55" />
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="959" height="269" rx="16" stroke="#27272A" stroke-width="1" />
+</svg>

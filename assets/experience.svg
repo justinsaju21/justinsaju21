@@ -1,0 +1,62 @@
+<svg width="960" height="270" viewBox="0 0 960 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Experience and Leadership timeline">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#101218" />
+      <stop offset="100%" stop-color="#0B0C10" />
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="40" x2="0" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="35%" stop-color="#38BDF8" />
+      <stop offset="70%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="269" rx="14" fill="url(#bg)" stroke="#27272A" stroke-width="1" />
+
+  <!-- Vertical timeline spine -->
+  <line x1="36" y1="36" x2="36" y2="214" stroke="url(#spine)" stroke-width="2" stroke-opacity="0.55" />
+
+  <!-- Row 1: ECHO -->
+  <g transform="translate(0, 26)">
+    <circle cx="36" cy="14" r="6" fill="#0B0C10" stroke="#818CF8" stroke-width="2" />
+    <circle cx="36" cy="14" r="2.2" fill="#818CF8" />
+    <text x="62" y="18" class="sans" font-size="15.5" font-weight="600" fill="#FAFAFA">Chief Director &amp; Founder</text>
+    <text x="928" y="18" text-anchor="end" class="mono" font-size="11.5" fill="#818CF8">ECHO · SRM IST</text>
+    <text x="62" y="38" class="sans" font-size="13.5" fill="#A1A1AA">Architecting and operating digital infrastructure and centralized web hosting for the ECE Department.</text>
+    <line x1="62" y1="52" x2="928" y2="52" stroke="#1F2028" stroke-width="1" />
+  </g>
+
+  <!-- Row 2: IEEE MTT-S -->
+  <g transform="translate(0, 86)">
+    <circle cx="36" cy="14" r="6" fill="#0B0C10" stroke="#38BDF8" stroke-width="2" />
+    <circle cx="36" cy="14" r="2.2" fill="#38BDF8" />
+    <text x="62" y="18" class="sans" font-size="15.5" font-weight="600" fill="#FAFAFA">Chair</text>
+    <text x="928" y="18" text-anchor="end" class="mono" font-size="11.5" fill="#38BDF8">IEEE MTT-S Student Branch</text>
+    <text x="62" y="38" class="sans" font-size="13.5" fill="#A1A1AA">Founded and lead the Microwave Theory and Techniques chapter, running workshops and joint initiatives.</text>
+    <line x1="62" y1="52" x2="928" y2="52" stroke="#1F2028" stroke-width="1" />
+  </g>
+
+  <!-- Row 3: Mannai Corporation -->
+  <g transform="translate(0, 146)">
+    <circle cx="36" cy="14" r="6" fill="#0B0C10" stroke="#34D399" stroke-width="2" />
+    <circle cx="36" cy="14" r="2.2" fill="#34D399" />
+    <text x="62" y="18" class="sans" font-size="15.5" font-weight="600" fill="#FAFAFA">Data Science Intern</text>
+    <text x="928" y="18" text-anchor="end" class="mono" font-size="11.5" fill="#34D399">Mannai Corporation</text>
+    <text x="62" y="38" class="sans" font-size="13.5" fill="#A1A1AA">Built enterprise data analytics pipelines and interactive visualization dashboards with Microsoft Power BI.</text>
+    <line x1="62" y1="52" x2="928" y2="52" stroke="#1F2028" stroke-width="1" />
+  </g>
+
+  <!-- Row 4: Dell / Intel -->
+  <g transform="translate(0, 206)">
+    <circle cx="36" cy="14" r="6" fill="#0B0C10" stroke="#C084FC" stroke-width="2" />
+    <circle cx="36" cy="14" r="2.2" fill="#C084FC" />
+    <text x="62" y="18" class="sans" font-size="15.5" font-weight="600" fill="#FAFAFA">Electronics Thermal Management Trainee</text>
+    <text x="928" y="18" text-anchor="end" class="mono" font-size="11.5" fill="#C084FC">Dell / Intel</text>
+    <text x="62" y="38" class="sans" font-size="13.5" fill="#A1A1AA">Executed component-level CFD simulations for high-performance computing using ANSYS Icepak.</text>
+  </g>
+</svg>

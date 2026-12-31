@@ -1,55 +1,86 @@
-# Justin Jacob Saju
+<div align="center">
+  <img src="./assets/hero.svg" alt="Justin Jacob Saju - Building systems across hardware, software, and applied AI" width="100%" />
+</div>
 
-**Electronics & Communication Engineering (Data Science) · Hardware · Software · Applied AI**
+<br />
 
-Undergraduate at SRM IST building systems at the intersection of embedded hardware, full-stack software, and local AI—from on-device multi-model voice assistants to IoT digital twins and department-scale web infrastructure.
+<div align="center">
+  <a href="mailto:justinsaju21@gmail.com">
+    <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/justin-jacob-saju">
+    <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/justinnnn_21">
+    <img src="https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
+  </a>
+</div>
 
-[Email](mailto:justinsaju21@gmail.com) · [LinkedIn](https://www.linkedin.com/in/justin-jacob-saju) · [Instagram](https://www.instagram.com/justinnnn_21)
+<br />
 
----
+<img src="./assets/divider.svg" alt="" width="100%" />
 
-## Selected Projects
+### Selected Projects
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **Echo AI** | Local multi-model voice assistant performing on-device reasoning and real-time speech interaction without external cloud APIs. | Python, FastAPI, PyTorch, Faster-Whisper |
-| **AI Virtual Sensor Laboratory** | IoT digital twin streaming real-time hardware sensor telemetry into an interactive dashboard augmented by the Google Gemini API. | Arduino, ESP8266, Next.js, Gemini API |
-| **5×5×5 Wireless LED Matrix** | Custom 3D LED matrix controlled over Wi-Fi using an ESP32 and custom multiplexing algorithms. | ESP32, C++, Wi-Fi |
-| **Portfolio Platform** | Content-managed web platform serving as a centralized documentation and portfolio hub. | React, Node.js, Sanity CMS |
+<div align="center">
+  <img src="./assets/projects.svg" alt="Selected Projects: Echo AI, AI Virtual Sensor Laboratory, 5x5x5 Wireless LED Matrix, Modern Portfolio Platform" width="100%" />
+</div>
 
----
+<br />
 
-## Experience & Leadership
+<img src="./assets/divider.svg" alt="" width="100%" />
 
-- **Chief Director & Founder, ECHO** — Architecting and operating digital infrastructure and centralized web hosting for the ECE Department at SRM IST.
-- **Chair, IEEE MTT-S Student Branch** — Founded and lead the Microwave Theory and Techniques Society chapter, organizing technical workshops and inter-departmental initiatives.
-- **Data Science Intern, Mannai Corporation** — Built enterprise data analytics pipelines and interactive visualization dashboards with Microsoft Power BI.
-- **Electronics Thermal Management Trainee, Dell / Intel** — Conducted component-level computational fluid dynamics (CFD) simulations for high-performance computing systems using ANSYS Icepak.
+### Experience &amp; Leadership
 
----
+<div align="center">
+  <img src="./assets/experience.svg" alt="Experience and Leadership timeline: ECHO, IEEE MTT-S, Mannai Corporation, Dell / Intel" width="100%" />
+</div>
 
-## Technical Stack
+<br />
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | Python, C, C++, SQL |
-| **AI & Software** | PyTorch, FastAPI, Faster-Whisper, Next.js, React, Node.js, Streamlit, Sanity CMS, Firebase |
-| **Embedded & Hardware** | ESP32, ESP8266, STM32, Arduino, KiCad, LTspice |
-| **Data, Simulation & Tools** | Power BI, MATLAB, ANSYS Icepak, Docker, Git, Linux, MySQL, VS Code, PowerShell, Google Antigravity |
+<img src="./assets/divider.svg" alt="" width="100%" />
 
----
+### Technical Stack
 
-## GitHub Activity
+<div align="center">
+  <img src="./assets/stack.svg" alt="Technical Stack: Languages, AI and Software, Embedded and EDA, Data and Infrastructure" width="100%" />
+</div>
+
+<br />
+
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+### GitHub Overview
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=justinsaju21&theme=tokyonight&hide_border=true&show_icons=true&v=1"
+    src="https://github-readme-stats.vercel.app/api?username=justinsaju21&bg_color=0d1117&title_color=fafafa&text_color=a1a1aa&icon_color=818cf8&border_color=27272a&show_icons=true&border_radius=12&v=2"
     alt="Justin Jacob Saju's GitHub statistics"
     width="49%"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=justinsaju21&theme=tokyonight&hide_border=true&layout=compact&v=1"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=justinsaju21&bg_color=0d1117&title_color=fafafa&text_color=a1a1aa&border_color=27272a&layout=compact&border_radius=12&v=2"
     alt="Justin Jacob Saju's most used programming languages"
     width="49%"
   />
+</div>
+
+<br />
+
+<div align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=justinsaju21&bg_color=0b0c10&color=a1a1aa&line=818cf8&point=38bdf8&area=true&area_color=818cf8&border_color=27272a&radius=12&custom_title=Contribution%20Activity"
+    alt="Justin Jacob Saju's GitHub contribution activity graph"
+    width="100%"
+  />
+</div>
+
+<br />
+
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+<div align="center">
+  <sub>Designed for clarity, performance, and reliability · <strong>Justin Jacob Saju</strong></sub>
 </div>
